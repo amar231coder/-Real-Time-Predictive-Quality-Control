@@ -88,5 +88,68 @@
     "totalColumns": 5003,
     "passRate": 0.5,
     "dateRange": "2025-08-05 00:00:00 to 2025-08-13 07:00:00"
+  },
+  {
+    "username": "admin",
+    "fileName": "train_numeric_10k.csv",
+    "uploadDate": "2025-08-08T04:16:36",
+    "totalRecords": 10000,
+    "totalColumns": 971,
+    "passRate": 0.0053,
+    "dateRange": "2025-08-05 00:00:00 to 2026-09-25 15:00:00"
+  },
+  {
+    "username": "admin",
+    "fileName": "synthetic_dataset_10k.csv",
+    "uploadDate": "2025-08-08T04:44:40",
+    "totalRecords": 200,
+    "totalColumns": 5003,
+    "passRate": 0.5,
+    "dateRange": "2025-08-05 00:00:00 to 2025-08-13 07:00:00"
+  },
+  {
+    "username": "admin",
+    "fileName": "synthetic_dataset_10k.csv",
+    "uploadDate": "2025-08-08T04:46:34",
+    "totalRecords": 200,
+    "totalColumns": 5003,
+    "passRate": 0.5,
+    "dateRange": "2025-08-05 00:00:00 to 2025-08-13 07:00:00"
+  },
+  {
+    "username": "admin",
+    "fileName": "synthetic_dataset_10k.csv",
+    "uploadDate": "2025-08-08T06:32:38",
+    "totalRecords": 200,
+    "totalColumns": 5003,
+    "passRate": 0.5,
+    "dateRange": "2025-08-05 00:00:00 to 2025-08-13 07:00:00"
+  },
+  {
+    "username": "admin",
+    "fileName": "synthetic_dataset_10k.csv",
+    "uploadDate": "2025-08-08T06:54:30",
+    "totalRecords": 200,
+    "totalColumns": 5003,
+    "passRate": 0.5,
+    "dateRange": "2025-08-05 00:00:00 to 2025-08-13 07:00:00"
+  },
+  {
+    "username": "admin",
+    "fileName": "synthetic_dataset_10k.csv",
+    "uploadDate": "2025-08-08T07:02:40",
+    "totalRecords": 200,
+    "totalColumns": 5003,
+    "passRate": 0.5,
+    "dateRange": "2025-08-05 00:00:00 to 2025-08-13 07:00:00"
+  },
+  {
+    "username": "admin",
+    "fileName": "synthetic_dataset_10k.csv",
+    "uploadDate": "2025-08-12T03:58:47",
+    "totalRecords": 200,
+    "totalColumns": 5003,
+    "passRate": 0.5,
+    "dateRange": "2025-08-05 00:00:00 to 2025-08-13 07:00:00"
   }
 ]

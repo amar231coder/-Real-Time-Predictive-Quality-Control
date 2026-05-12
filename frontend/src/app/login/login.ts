@@ -43,4 +43,4 @@ export class LoginComponent {
     error: () => this.error = 'Invalid credentials'
   });
 }
-}
+} 
