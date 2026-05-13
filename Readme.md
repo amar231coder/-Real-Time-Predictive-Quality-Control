@@ -8,6 +8,8 @@ Developed by:
   - Punnam Pardeep
   - Shivakrishnan
 
+Repository: https://github.com/amar231coder/-Real-Time-Predictive-Quality-Control.git
+
 ---
 
 ## 🔧 Features
